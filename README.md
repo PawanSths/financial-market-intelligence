@@ -40,7 +40,7 @@ honest about what the numbers do and don't mean.
 Setup and caveats are in [README_dashboard.md](README_dashboard.md).
 
 It needs `Artifacts/nvda_daily_market_timeline_private.csv`, which isn't in this repo
-(see Data below).
+(see Data below)
 
 ## Notebooks
 
@@ -126,19 +126,7 @@ differently licensed model.
 The price and news sources have their own restrictions, which is why the raw data
 isn't in this repo.
 
-## Layout
 
-```
-app.py                      Streamlit dashboard
-src/
-  text_cleaning.py          shared cleaning rules, used by notebooks and app
-  dashboard_data.py         loading, validation, filtering
-  dashboard_charts.py       Plotly builders and theme
-notebooks/                  01 inspection, 02 baselines, 03 FinBERT
-results/                    metrics, confusion matrices, the pinned split
-data/raw/                   source CSVs go here (not committed)
-Artifacts/                  timeline + model weights (not committed)
-```
 
 ## Setup
 
@@ -153,5 +141,3 @@ For the notebooks you'll also want:
 .\.venv\Scripts\python.exe -m pip install scikit-learn ftfy matplotlib seaborn ipykernel
 ```
 
-`ipykernel` is the one people forget. Without it VS Code won't offer `.venv` as a
-notebook kernel at all.

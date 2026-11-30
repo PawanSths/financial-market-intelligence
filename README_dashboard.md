@@ -125,14 +125,6 @@ Beyond that:
 - FinBERT's weights are CC BY-NC-SA 4.0, non-commercial. Raw headlines aren't in this
   repo, and both data sources carry usage restrictions.
 
-## Code
-
-```
-app.py                      layout and sections
-src/dashboard_data.py       loading, validation, filtering, KPIs
-src/dashboard_charts.py     Plotly builders and the shared theme
-.streamlit/config.toml      dark theme tokens
-```
 
 Theme colours live in `config.toml` rather than injected CSS, because Streamlit's own
 widgets read theme tokens from there. CSS only covers what config can't reach.
@@ -151,10 +143,3 @@ legend or label. Colour is never the only cue.
 **`ModuleNotFoundError: streamlit`** — install into the venv:
 `.\.venv\Scripts\python.exe -m pip install -r requirements-dashboard.txt`
 
-**Port 8501 busy** — something else is already on it, often an earlier run that didn't
-shut down. Either kill it or use `--server.port 8502`.
-
-**Edited `src/` and nothing changed** — Streamlit's file watcher doesn't reliably reload
-imported modules. Restart the server.
-
-**Stale data after swapping the CSV** — press `C` in the browser to clear the cache.
