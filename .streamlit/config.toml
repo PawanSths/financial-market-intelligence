@@ -1,0 +1,17 @@
+# Theme for the Financial Market Intelligence dashboard.
+#
+# Set here rather than via injected CSS: Streamlit's own widgets (header bar,
+# buttons, metric labels, sidebar controls) read these tokens directly, so
+# theming them in config is what actually makes them dark. CSS overrides in
+# app.py only cover what this cannot reach.
+
+[theme]
+base = "dark"
+primaryColor = "#5598e7"
+backgroundColor = "#0f1621"
+secondaryBackgroundColor = "#151e2d"
+textColor = "#e6edf6"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false

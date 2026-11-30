@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------------------
+# Restricted data — never commit.
+# ---------------------------------------------------------------------------
+
+# Aggregated NVDA timeline, the DistilRoBERTa weights (328 MB) and the exported
+# chart. Derived from Yahoo Finance and a third-party analyst-rating news
+# dataset, both carrying usage restrictions.
+Artifacts/
+artifacts/
+
+# Source sentiment corpus: ~12k raw tweet texts. Publicly downloadable, but
+# redistributing tweet content in bulk is a separate question from using it.
+# See data/raw/README.md for how to fetch it.
+data/raw/*.csv
+
+# Per-row predictions — carries the full text of 1,432 tweets.
+results/finbert_internal_predictions.csv
+
+# ---------------------------------------------------------------------------
+# Environment and build artefacts
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+env/
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+.ipynb_checkpoints/
+
+# Streamlit secrets (config.toml is committed; secrets never are)
+.streamlit/secrets.toml
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
